@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "saturday-studio": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://saturday-studio.online/mcp", "--header", "Authorization:${AUTH_HEADER}"],
+      "env": { "AUTH_HEADER": "Bearer ssk_YOUR_TOKEN" }
+    }
+  }
+}

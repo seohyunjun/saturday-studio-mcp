@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "saturday-studio": {
+      "type": "http",
+      "url": "https://saturday-studio.online/mcp",
+      "headers": { "Authorization": "Bearer ${SATURDAY_STUDIO_TOKEN}" }
+    }
+  }
+}
